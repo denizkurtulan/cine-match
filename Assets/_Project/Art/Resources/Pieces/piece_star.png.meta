@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: 17b2c13b9a6c0442185b255a15ad5550
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3159421163509146879
+    second: piece_star_0
+  - first:
+      213: 3678816058889542751
+    second: piece_star_1
+  - first:
+      213: -2716136170307551268
+    second: piece_star_2
+  - first:
+      213: 5410561028007656731
+    second: piece_star_3
+  - first:
+      213: -8147226338342285733
+    second: piece_star_4
+  - first:
+      213: -7527873246330694577
+    second: piece_star_5
+  - first:
+      213: 8945028465668734592
+    second: piece_star_6
+  - first:
+      213: 3655937151988591398
+    second: piece_star_7
+  - first:
+      213: 4593550974063898745
+    second: piece_star_8
+  - first:
+      213: 6719086535624542122
+    second: piece_star_9
+  - first:
+      213: 3321491173275417125
+    second: piece_star_10
+  - first:
+      213: -8649722356384035437
+    second: piece_star_11
+  - first:
+      213: -2690067637958189532
+    second: piece_star_12
+  - first:
+      213: -3294961119520637497
+    second: piece_star_13
+  - first:
+      213: -5601497247165510909
+    second: piece_star_14
+  - first:
+      213: 5360067974890512209
+    second: piece_star_15
+  - first:
+      213: 7929686516515962487
+    second: piece_star_16
+  - first:
+      213: 7442814888596839687
+    second: piece_star_17
+  - first:
+      213: 4235077854049649302
+    second: piece_star_18
+  - first:
+      213: -1551804963826591927
+    second: piece_star_19
+  - first:
+      213: 9146422132944020786
+    second: piece_star_20
+  - first:
+      213: 1513246975308926053
+    second: piece_star_21
+  - first:
+      213: -5509279246577307642
+    second: piece_star_22
+  - first:
+      213: -3995261361416963576
+    second: piece_star_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: piece_star_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 59
+        width: 905
+        height: 912
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b9f2de03b7724d0800000000000000
+      internalID: -3159421163509146879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_1
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 953
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c1d10e6b7cd0330800000000000000
+      internalID: 3678816058889542751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_2
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 942
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf7a373b885e4ad0800000000000000
+      internalID: -2716136170307551268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_3
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 961
+        width: 50
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1df7fda69c261b40800000000000000
+      internalID: 5410561028007656731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 936
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ec666afcc3fee80800000000000000
+      internalID: -8147226338342285733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_5
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 856
+        width: 102
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44da46ba2f978790800000000000000
+      internalID: -7527873246330694577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_6
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 933
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e31f92fff132c70800000000000000
+      internalID: 8945028465668734592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 925
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bee61487f7cb230800000000000000
+      internalID: 3655937151988591398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_8
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 926
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9707ab2f5429fbf30800000000000000
+      internalID: 4593550974063898745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_9
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 905
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7c20bda9dfe3d50800000000000000
+      internalID: 6719086535624542122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_10
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 922
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a3da3cf9e481e20800000000000000
+      internalID: 3321491173275417125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_11
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 922
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d89f5585306f780800000000000000
+      internalID: -8649722356384035437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 874
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e5ab16cb5faaad0800000000000000
+      internalID: -2690067637958189532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_13
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 889
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdbf3ab152f542d0800000000000000
+      internalID: -3294961119520637497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_14
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 910
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b0f548eeb7342b0800000000000000
+      internalID: -5601497247165510909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_15
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 899
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fdb4f9c69c26a40800000000000000
+      internalID: 5360067974890512209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_16
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 726
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e732d9fd7eb0e60800000000000000
+      internalID: 7929686516515962487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_17
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 701
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d9dcb15b03a4760800000000000000
+      internalID: 7442814888596839687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_18
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 666
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692c0ceaed406ca30800000000000000
+      internalID: 4235077854049649302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_19
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 395
+        width: 122
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9479d627b91e67ae0800000000000000
+      internalID: -1551804963826591927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_20
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 531
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23526e7587e9eee70800000000000000
+      internalID: 9146422132944020786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_21
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 498
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c09b44b12200510800000000000000
+      internalID: 1513246975308926053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_22
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 461
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600f353f6bb1b83b0800000000000000
+      internalID: -5509279246577307642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_star_23
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 401
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80af5e7a5fafd88c0800000000000000
+      internalID: -3995261361416963576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      piece_star_0: -3159421163509146879
+      piece_star_1: 3678816058889542751
+      piece_star_10: 3321491173275417125
+      piece_star_11: -8649722356384035437
+      piece_star_12: -2690067637958189532
+      piece_star_13: -3294961119520637497
+      piece_star_14: -5601497247165510909
+      piece_star_15: 5360067974890512209
+      piece_star_16: 7929686516515962487
+      piece_star_17: 7442814888596839687
+      piece_star_18: 4235077854049649302
+      piece_star_19: -1551804963826591927
+      piece_star_2: -2716136170307551268
+      piece_star_20: 9146422132944020786
+      piece_star_21: 1513246975308926053
+      piece_star_22: -5509279246577307642
+      piece_star_23: -3995261361416963576
+      piece_star_3: 5410561028007656731
+      piece_star_4: -8147226338342285733
+      piece_star_5: -7527873246330694577
+      piece_star_6: 8945028465668734592
+      piece_star_7: 3655937151988591398
+      piece_star_8: 4593550974063898745
+      piece_star_9: 6719086535624542122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

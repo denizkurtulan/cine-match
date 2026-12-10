@@ -1,0 +1,821 @@
+fileFormatVersion: 2
+guid: 7f3d627c3252040b397ca0182ed3cb29
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6929298452239156766
+    second: piece_popcorn_0
+  - first:
+      213: 7971794360533539981
+    second: piece_popcorn_1
+  - first:
+      213: -4310513827737072046
+    second: piece_popcorn_2
+  - first:
+      213: 3050073113363508089
+    second: piece_popcorn_3
+  - first:
+      213: 2909458644232203683
+    second: piece_popcorn_4
+  - first:
+      213: 4209320383852847020
+    second: piece_popcorn_5
+  - first:
+      213: -8727084811884670669
+    second: piece_popcorn_6
+  - first:
+      213: -4643942080117827465
+    second: piece_popcorn_7
+  - first:
+      213: -4038545653996352300
+    second: piece_popcorn_8
+  - first:
+      213: 3712553009997929683
+    second: piece_popcorn_9
+  - first:
+      213: 4907149064861580324
+    second: piece_popcorn_10
+  - first:
+      213: 1547456463274560874
+    second: piece_popcorn_11
+  - first:
+      213: -3301278307065726308
+    second: piece_popcorn_12
+  - first:
+      213: 370167281757652680
+    second: piece_popcorn_13
+  - first:
+      213: -6130154090236417963
+    second: piece_popcorn_14
+  - first:
+      213: -4608759080635771182
+    second: piece_popcorn_15
+  - first:
+      213: 6169840428060739966
+    second: piece_popcorn_16
+  - first:
+      213: -7498977742139716463
+    second: piece_popcorn_17
+  - first:
+      213: -6940924428249568159
+    second: piece_popcorn_18
+  - first:
+      213: -1474266491502143048
+    second: piece_popcorn_19
+  - first:
+      213: 8900597892962290417
+    second: piece_popcorn_20
+  - first:
+      213: -8422170456438791594
+    second: piece_popcorn_21
+  - first:
+      213: -3866095998036517036
+    second: piece_popcorn_22
+  - first:
+      213: -5013705349268072834
+    second: piece_popcorn_23
+  - first:
+      213: 5338761409101972822
+    second: piece_popcorn_24
+  - first:
+      213: -5993344779760346141
+    second: piece_popcorn_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: piece_popcorn_0
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 59
+        width: 713
+        height: 908
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9fe9b45cf26df90800000000000000
+      internalID: -6929298452239156766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_1
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 949
+        width: 57
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c501a0cb081ae60800000000000000
+      internalID: 7971794360533539981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_2
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 919
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e8252038afd24c0800000000000000
+      internalID: -4310513827737072046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_3
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 954
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b600d2659045a20800000000000000
+      internalID: 3050073113363508089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_4
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 922
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad6622d839706820800000000000000
+      internalID: 2909458644232203683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 915
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf1c5156928a6a30800000000000000
+      internalID: 4209320383852847020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_6
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 917
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33158e60a9a23e680800000000000000
+      internalID: -8727084811884670669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_7
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 913
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778961568476d8fb0800000000000000
+      internalID: -4643942080117827465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_8
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 899
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc8954ff1434f7c0800000000000000
+      internalID: -4038545653996352300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_9
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 861
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcdbbaea43a58330800000000000000
+      internalID: 3712553009997929683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_10
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 822
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cf6f64312b91440800000000000000
+      internalID: 4907149064861580324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_11
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 804
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dccde547ba97510800000000000000
+      internalID: 1547456463274560874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_12
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 773
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9af4a2eed08f22d0800000000000000
+      internalID: -3301278307065726308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_13
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 791
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c603a87e29132500800000000000000
+      internalID: 370167281757652680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 769
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ec0975515deaa0800000000000000
+      internalID: -6130154090236417963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_15
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 776
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6595fc8066a00c0800000000000000
+      internalID: -4608759080635771182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_16
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 723
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79876b1e2daf9550800000000000000
+      internalID: 6169840428060739966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_17
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 744
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c833d89774ee790800000000000000
+      internalID: -7498977742139716463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_18
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 751
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c6a51d102ecaf90800000000000000
+      internalID: -6940924428249568159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 695
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9d0cddf6a5a8be0800000000000000
+      internalID: -1474266491502143048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_20
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 685
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa8b9250a6458b70800000000000000
+      internalID: 8900597892962290417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_21
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 511
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6522d2aa7907e1b80800000000000000
+      internalID: -8422170456438791594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_22
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 488
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f59795c2ed85ac0800000000000000
+      internalID: -3866095998036517036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_23
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7696607c8dbb6ab0800000000000000
+      internalID: -5013705349268072834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_24
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 139
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65546123737171a40800000000000000
+      internalID: 5338761409101972822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_popcorn_25
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 137
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb51f94dac53dca0800000000000000
+      internalID: -5993344779760346141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      piece_popcorn_0: -6929298452239156766
+      piece_popcorn_1: 7971794360533539981
+      piece_popcorn_10: 4907149064861580324
+      piece_popcorn_11: 1547456463274560874
+      piece_popcorn_12: -3301278307065726308
+      piece_popcorn_13: 370167281757652680
+      piece_popcorn_14: -6130154090236417963
+      piece_popcorn_15: -4608759080635771182
+      piece_popcorn_16: 6169840428060739966
+      piece_popcorn_17: -7498977742139716463
+      piece_popcorn_18: -6940924428249568159
+      piece_popcorn_19: -1474266491502143048
+      piece_popcorn_2: -4310513827737072046
+      piece_popcorn_20: 8900597892962290417
+      piece_popcorn_21: -8422170456438791594
+      piece_popcorn_22: -3866095998036517036
+      piece_popcorn_23: -5013705349268072834
+      piece_popcorn_24: 5338761409101972822
+      piece_popcorn_25: -5993344779760346141
+      piece_popcorn_3: 3050073113363508089
+      piece_popcorn_4: 2909458644232203683
+      piece_popcorn_5: 4209320383852847020
+      piece_popcorn_6: -8727084811884670669
+      piece_popcorn_7: -4643942080117827465
+      piece_popcorn_8: -4038545653996352300
+      piece_popcorn_9: 3712553009997929683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

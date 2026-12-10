@@ -1,0 +1,20 @@
+{
+    "name": "Match3.Game",
+    "rootNamespace": "Match3.Game",
+    "references": [
+        "Match3.Core",
+        "Match3.Motion",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

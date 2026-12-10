@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ce45c1ff89cd46738097968b077ec75, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: Match3.Game::Match3.Game.LevelCatalog
+  levels:
+  - {fileID: 11400000, guid: dc9205ac523d047358bf1591a59a3e6f, type: 2}
+  - {fileID: 11400000, guid: 2542bdb0db57543d585ea33de359bb2b, type: 2}
+  - {fileID: 11400000, guid: 36b1af79e8df64aa88c9ee436f17e819, type: 2}
+  - {fileID: 11400000, guid: 61f3b0574d8d5460aab9d7e4efd5f97e, type: 2}
+  - {fileID: 11400000, guid: 0ba906e5dd7524785971c437cd612000, type: 2}
+  - {fileID: 11400000, guid: ef436fa3790a44bdaaa1e2c8e22db783, type: 2}
+  - {fileID: 11400000, guid: 8642c1b77e68142c185ef8fb10c5bcbb, type: 2}
+  - {fileID: 11400000, guid: a27adf271583646a89b0c9729b089a08, type: 2}
+  - {fileID: 11400000, guid: e145bf1e52bd549f883a8cd9a7f33ce9, type: 2}
+  - {fileID: 11400000, guid: cdf2d7c95409342c0a9670bded925e18, type: 2}
+  - {fileID: 11400000, guid: 1f71101cc17b94b59b9b7c5fef23cf18, type: 2}
+  - {fileID: 11400000, guid: 71fd5cfb7b8404fbeace25e14f635d91, type: 2}
+  - {fileID: 11400000, guid: 1e673f243b3264a1ab65f8ffd74a0aaa, type: 2}
+  - {fileID: 11400000, guid: dea02f8aeda40442a9bd9563b2824642, type: 2}
+  - {fileID: 11400000, guid: 5326e697edbc743e8b2fe18ca9414965, type: 2}

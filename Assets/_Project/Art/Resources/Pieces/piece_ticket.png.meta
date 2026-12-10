@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: 4aabd7fcc61bf42cfac19e50a8bc9ff7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4181770808470976627
+    second: piece_ticket_0
+  - first:
+      213: 5307108533208702692
+    second: piece_ticket_1
+  - first:
+      213: 7975292131260378751
+    second: piece_ticket_2
+  - first:
+      213: -6933956775220399237
+    second: piece_ticket_3
+  - first:
+      213: 5536998509264744353
+    second: piece_ticket_4
+  - first:
+      213: -7855705637775691033
+    second: piece_ticket_5
+  - first:
+      213: 6164122014479343387
+    second: piece_ticket_6
+  - first:
+      213: 635561507256418702
+    second: piece_ticket_7
+  - first:
+      213: 1350699656787523118
+    second: piece_ticket_8
+  - first:
+      213: 4575047418864109215
+    second: piece_ticket_9
+  - first:
+      213: -7962252728962472604
+    second: piece_ticket_10
+  - first:
+      213: -6106495677069694829
+    second: piece_ticket_11
+  - first:
+      213: 4490194846735365920
+    second: piece_ticket_12
+  - first:
+      213: -2265817424325996641
+    second: piece_ticket_13
+  - first:
+      213: 6574498412073283272
+    second: piece_ticket_14
+  - first:
+      213: 7339333454731653832
+    second: piece_ticket_15
+  - first:
+      213: -4038660817508702840
+    second: piece_ticket_16
+  - first:
+      213: 1112440466654260571
+    second: piece_ticket_17
+  - first:
+      213: 2674835248914629932
+    second: piece_ticket_18
+  - first:
+      213: -1407136558751599808
+    second: piece_ticket_19
+  - first:
+      213: 5576378123012459096
+    second: piece_ticket_20
+  - first:
+      213: 2301584670830314451
+    second: piece_ticket_21
+  - first:
+      213: 7895767691946378294
+    second: piece_ticket_22
+  - first:
+      213: -6745332321200588032
+    second: piece_ticket_23
+  - first:
+      213: -8142042088844035013
+    second: piece_ticket_24
+  - first:
+      213: 7992654673382511482
+    second: piece_ticket_25
+  - first:
+      213: -4485551811573907977
+    second: piece_ticket_26
+  - first:
+      213: 851994769878823272
+    second: piece_ticket_27
+  - first:
+      213: -1067967159569253274
+    second: piece_ticket_28
+  - first:
+      213: 522381690201114507
+    second: piece_ticket_29
+  - first:
+      213: 49148955599202926
+    second: piece_ticket_30
+  - first:
+      213: -965997100255765567
+    second: piece_ticket_31
+  - first:
+      213: 1200334615721766452
+    second: piece_ticket_32
+  - first:
+      213: 171704462295252237
+    second: piece_ticket_33
+  - first:
+      213: 1456496847614806548
+    second: piece_ticket_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: piece_ticket_0
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 897
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378b203f462a80a30800000000000000
+      internalID: 4181770808470976627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_1
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 911
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee595ab713a6a940800000000000000
+      internalID: 5307108533208702692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_2
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 910
+        width: 55
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e2ebf30fdedae60800000000000000
+      internalID: 7975292131260378751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_3
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 910
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b733315fc03a5cf90800000000000000
+      internalID: -6933956775220399237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_4
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 910
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afa792dece57dc40800000000000000
+      internalID: 5536998509264744353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_5
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 875
+        width: 60
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2b850085deaf290800000000000000
+      internalID: -7855705637775691033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_6
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 909
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fd431305c5b8550800000000000000
+      internalID: 6164122014479343387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_7
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 110
+        width: 860
+        height: 795
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e814ee0d2d7f1d800800000000000000
+      internalID: 635561507256418702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_8
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 846
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26ff097e26aeb210800000000000000
+      internalID: 1350699656787523118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_9
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 866
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9686f74365dd7f30800000000000000
+      internalID: 4575047418864109215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_10
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 845
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465ae4e2455608190800000000000000
+      internalID: -7962252728962472604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_11
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 846
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986dc9098e514ba0800000000000000
+      internalID: -6106495677069694829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_12
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 834
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02773fb4c60605e30800000000000000
+      internalID: 4490194846735365920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_13
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 802
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f8821be033e80e0800000000000000
+      internalID: -2265817424325996641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_14
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 786
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce6ffbf87f4d3b50800000000000000
+      internalID: 6574498412073283272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_15
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 727
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2bb6144ec8ad560800000000000000
+      internalID: 7339333454731653832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_16
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 739
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885ea1c526bc3f7c0800000000000000
+      internalID: -4038660817508702840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_17
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 756
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d62b0e5be207f00800000000000000
+      internalID: 1112440466654260571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_18
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 712
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25004cac7cee1520800000000000000
+      internalID: 2674835248914629932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_19
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 703
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043352151c8d87ce0800000000000000
+      internalID: -1407136558751599808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_20
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 688
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aca63ab56436d40800000000000000
+      internalID: 5576378123012459096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_21
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 403
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d34355501fd0ff10800000000000000
+      internalID: 2301584670830314451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_22
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 377
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634487bd1e6639d60800000000000000
+      internalID: 7895767691946378294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_23
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 374
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bb0eefdf3c362a0800000000000000
+      internalID: -6745332321200588032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_24
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 362
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cfb2ccbd7a10f80800000000000000
+      internalID: -8142042088844035013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_25
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 339
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73945b141d9bee60800000000000000
+      internalID: 7992654673382511482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_26
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 339
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdf681946e10c1c0800000000000000
+      internalID: -4485551811573907977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_27
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 326
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8613e19aab4e2db00800000000000000
+      internalID: 851994769878823272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_28
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 315
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c7716d681dd21f0800000000000000
+      internalID: -1067967159569253274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_29
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 296
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b870b99216fdf3700800000000000000
+      internalID: 522381690201114507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_30
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a6297f6bc9ea000800000000000000
+      internalID: 49148955599202926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_31
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 309
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb923161c61892f0800000000000000
+      internalID: -965997100255765567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_32
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 309
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e63bd29f178a010800000000000000
+      internalID: 1200334615721766452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_33
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 278
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d35797c44026200800000000000000
+      internalID: 171704462295252237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: piece_ticket_34
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 115
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a8e828a24863410800000000000000
+      internalID: 1456496847614806548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      piece_ticket_0: 4181770808470976627
+      piece_ticket_1: 5307108533208702692
+      piece_ticket_10: -7962252728962472604
+      piece_ticket_11: -6106495677069694829
+      piece_ticket_12: 4490194846735365920
+      piece_ticket_13: -2265817424325996641
+      piece_ticket_14: 6574498412073283272
+      piece_ticket_15: 7339333454731653832
+      piece_ticket_16: -4038660817508702840
+      piece_ticket_17: 1112440466654260571
+      piece_ticket_18: 2674835248914629932
+      piece_ticket_19: -1407136558751599808
+      piece_ticket_2: 7975292131260378751
+      piece_ticket_20: 5576378123012459096
+      piece_ticket_21: 2301584670830314451
+      piece_ticket_22: 7895767691946378294
+      piece_ticket_23: -6745332321200588032
+      piece_ticket_24: -8142042088844035013
+      piece_ticket_25: 7992654673382511482
+      piece_ticket_26: -4485551811573907977
+      piece_ticket_27: 851994769878823272
+      piece_ticket_28: -1067967159569253274
+      piece_ticket_29: 522381690201114507
+      piece_ticket_3: -6933956775220399237
+      piece_ticket_30: 49148955599202926
+      piece_ticket_31: -965997100255765567
+      piece_ticket_32: 1200334615721766452
+      piece_ticket_33: 171704462295252237
+      piece_ticket_34: 1456496847614806548
+      piece_ticket_4: 5536998509264744353
+      piece_ticket_5: -7855705637775691033
+      piece_ticket_6: 6164122014479343387
+      piece_ticket_7: 635561507256418702
+      piece_ticket_8: 1350699656787523118
+      piece_ticket_9: 4575047418864109215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

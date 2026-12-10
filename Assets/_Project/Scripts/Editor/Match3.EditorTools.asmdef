@@ -1,0 +1,23 @@
+{
+    "name": "Match3.EditorTools",
+    "rootNamespace": "Match3.EditorTools",
+    "references": [
+        "Match3.Core",
+        "Match3.Motion",
+        "Match3.Game",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

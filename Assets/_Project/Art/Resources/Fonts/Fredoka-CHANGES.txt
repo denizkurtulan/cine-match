@@ -1,0 +1,6 @@
+Fredoka-SemiBold.ttf is a modified version of Fredoka (SIL Open Font License 1.1, see Fredoka-OFL.txt),
+from google/fonts ofl/fredoka/Fredoka[wdth,wght].ttf:
+- 2026-12-08: a static instance at wght 600, wdth 100 (fontTools varLib.instancer).
+- 2026-12-08: vertical metrics recentred for Unity's Text, which centres the font's line box: hhea and OS/2
+  ascent 974 -> 955, descent 236 -> 255 (the same 1210 line), so the line's middle is the cap height's middle
+  (700 / 2) and capitals sit in the middle of buttons and ribbons. Glyphs are unchanged.

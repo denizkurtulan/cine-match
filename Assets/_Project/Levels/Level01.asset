@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613bd8ca4350d460eb65607406663198, type: 3}
+  m_Name: Level01
+  m_EditorClassIdentifier: Match3.Game::Match3.Game.LevelAsset
+  levelName: Level 1
+  width: 7
+  height: 7
+  layout: '_ _ _ _ _ _ _
+
+    _ _ _ _ _ _ _
+
+    _ _ _ _ _ _ _
+
+    _ R R Y R _ _
+
+    _ _ _ R _ _ _
+
+    _ _ _ _ _ _ _
+
+    _ _ _ _ _ _ _'
+  colorCount: 4
+  moves: 24
+  hard: 0
+  superHard: 0
+  machines: 0
+  goals:
+  - type: 0
+    color: 0
+    target: 65
+  seed: 5
