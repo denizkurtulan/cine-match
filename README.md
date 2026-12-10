@@ -5,11 +5,11 @@
 <p align="center">
   <img src="media/home.png" width="260" alt="Home screen">
   <img src="media/level.png" width="260" alt="A level in the Western episode">
+  <img src="media/specials.png" width="260" alt="The final level, with spotlights, stunt pigeons and a pyro on the board">
 </p>
 <p align="center">
   <img src="media/areas.png" width="260" alt="The Areas tab">
   <img src="media/area-complete.png" width="260" alt="The Backlot area, fully built">
-  <img src="media/specials.png" width="260" alt="The final level, with spotlights, stunt pigeons and a pyro on the board">
 </p>
 
 ## About
