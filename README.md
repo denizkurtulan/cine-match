@@ -9,6 +9,7 @@
 <p align="center">
   <img src="media/areas.png" width="260" alt="The Areas tab">
   <img src="media/area-complete.png" width="260" alt="The Backlot area, fully built">
+  <img src="media/specials.png" width="260" alt="The final level, with spotlights, stunt pigeons and a pyro on the board">
 </p>
 
 ## About
